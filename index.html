@@ -57,9 +57,23 @@
     <div class="card">
       <h2>WELCOME, AGENT S</h2>
       <p>Dein eigenes Cyber-Gaming-Dashboard.</p>
-      <button onclick="alert('VOID X SYSTEM ONLINE!')">
-        INITIALIZE SYSTEM
-      </button>
+     <button onclick="startSystem()">
+  INITIALIZE SYSTEM
+</button>
+
+<div id="terminal" style="display:none; margin-top:20px; color:#00ffcc;">
+  <p>> VOID X BOOT SEQUENCE...</p>
+  <p>> SYSTEM CHECK: OK</p>
+  <p>> RGB CORE: ACTIVE</p>
+  <p>> AGENT S ACCESS GRANTED</p>
+  <p>⚡ VOID X IS READY ⚡</p>
+</div>
+
+<script>
+function startSystem() {
+  document.getElementById("terminal").style.display = "block";
+}
+</script>
     </div>
   </main>
 
